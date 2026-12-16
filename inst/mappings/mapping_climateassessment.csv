@@ -3,9 +3,9 @@ idx;variable;unit;piam_variable;piam_unit;piam_factor;piam_spatial;internal_comm
 2;Emissions|CO2|AFOLU;Mt CO2/yr;Emi|CA|CO2|Land-Use Change;Mt CO2/yr;;;;;CO2 emissions from agriculture,forestry and other land use (IPCC category 3);R
 3;Emissions|CO2|Energy and Industrial Processes;Mt CO2/yr;Emi|CA|CO2|Energy and Industrial Processes;Mt CO2/yr;;;;;CO2 emissions from energy use on supply and demand side (IPCC category 1A,1B) and from industrial processes (IPCC categories 2A,B,C,E);R
 4;Emissions|BC;Mt BC/yr;Emi|CA|BC;Mt BC/yr;;;;;total black carbon emissions;R
-;Emissions|C2F6;kt C2F6/yr;Emi|CA|C2F6;kt C2F6/yr;;;;;total emissions of C2F6;R
-;Emissions|C6F14;kt C6F14/yr;Emi|CA|C6F14;kt C6F14/yr;;;;;total emissions of CF6F14;R
-;Emissions|CF4;kt CF4-equiv/yr;Emi|CA|CF4;kt CF4/yr;;;;;total emissions of CF4;R
+;Emissions|PFC|C2F6;kt C2F6/yr;Emi|CA|C2F6;kt C2F6/yr;;;;;total emissions of C2F6;R
+;Emissions|PFC|C6F14;kt C6F14/yr;Emi|CA|C6F14;kt C6F14/yr;;;;;total emissions of CF6F14;R
+;Emissions|PFC|CF4;kt CF4/yr;Emi|CA|CF4;kt CF4/yr;;;;;total emissions of CF4;R
 5;Emissions|CFC;Mt CO2-equiv/yr;;;;;;;;
 6;Emissions|CH4;Mt CH4/yr;Emi|CA|CH4;Mt CH4/yr;;;;;total CH4 emissions;R
 7;Emissions|CO;Mt CO/yr;Emi|CA|CO;Mt CO/yr;;;;;total CO emissions;R
