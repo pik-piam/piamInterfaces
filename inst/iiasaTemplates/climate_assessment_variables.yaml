@@ -40,12 +40,6 @@
     unit: Mt CO2/yr
 - Carbon Utilization|CCS|Industry:
     unit: Mt CO2/yr
-- Emissions|C2F6:
-    unit: kt C2F6/yr
-- Emissions|C6F14:
-    unit: kt C6F14/yr
-- Emissions|CF4:
-    unit: kt CF4-equiv/yr
 - Emissions|CH4:
     unit: Mt CH4/yr
 - Emissions|CH4|AFOLU|Land:
@@ -132,6 +126,12 @@
     unit: kt N2O/yr
 - Emissions|PFC:
     unit: kt CF4-equiv/yr
+- Emissions|PFC|C2F6:
+    unit: kt C2F6/yr
+- Emissions|PFC|C6F14:
+    unit: kt C6F14/yr
+- Emissions|PFC|CF4:
+    unit: kt CF4/yr
 - Emissions|SF6:
     unit: kt SF6/yr
 - Emissions|BC:
